@@ -1,0 +1,17 @@
+{
+  "features": [
+    "current_mean",
+    "current_std",
+    "current_hf",
+    "vib_rms",
+    "temp_c",
+    "volt"
+  ],
+  "dropped": [],
+  "healthy_anchor": 0.1714015628179451,
+  "fault_anchor": -0.09746504795359767,
+  "thresholds": {
+    "watch": 70.0,
+    "maintenance": 40.0
+  }
+}
